@@ -1,0 +1,266 @@
+
+@import url(tailwindcss);
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('/src/assets/fonts/Janna.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'QR';
+  src: url('/src/assets/fonts/QR.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+ body {
+            
+            background-color: #f8fafc;
+            scroll-behavior: smooth;
+
+
+
+
+              font-family: 'MyCustomFont' !important;
+  margin: 0;
+  padding: 0;
+  direction: rtl;  /* مهم للـ RTL */
+  text-align: right;
+        }
+        /* تصميم زر رئيسي */
+        .main-cta {
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(14, 165, 233, 0.4);
+        }
+        .main-cta:hover {
+            box-shadow: 0 6px 20px rgba(14, 165, 233, 0.6);
+            transform: translateY(-2px);
+        }
+        /* بطاقة القسم */
+        .section-card-item {
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+        }
+        .section-card-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        /* تعديل لعرض القائمة المنسدلة الطويلة */
+        .dropdown-menu {
+            max-height: 400px;
+            overflow-y: auto;
+            width: 300px; 
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 10, 0, 0.04);
+        }
+        
+        /* التمرير الأفقي لـ CSS مع snapping */
+        .scroll-slider {
+            scroll-snap-type: x mandatory; 
+            -webkit-overflow-scrolling: touch; 
+            scrollbar-width: none; 
+        }
+        .scroll-slider::-webkit-scrollbar {
+            display: none; 
+        }
+        .scroll-item {
+            scroll-snap-align: start; 
+        }
+
+        /* تصميم البطاقات المدمجة (الرسوم البيانية) */
+        .tech-card {
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.5rem;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        .tech-card h3 {
+            z-index: 10;
+            position: relative;
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+        .tech-card p {
+            z-index: 10;
+            position: relative;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+        }
+
+        /* أنماط مدمجة تمثل كل موضوع (لضمان ظهورها) - (لم يتم تغييرها) */
+
+       
+        .ai-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); 
+        }
+        .ai-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='25' cy='25' r='5' fill='%2360a5fa' opacity='0.5'/%3E%3Ccircle cx='75' cy='75' r='5' fill='%2360a5fa' opacity='0.5'/%3E%3Cline x1='25' y1='25' x2='75' y2='75' stroke='%2360a5fa' stroke-width='1' opacity='0.3'/%3E%3C/svg%3E");
+            background-size: 20%;
+            opacity: 0.6;
+        }
+
+        /* 2. الأمن السيبراني */
+        .cyber-bg {
+            background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+        }
+        .cyber-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0 L100 30 L100 70 L50 100 L0 70 L0 30 Z' fill='%2334d399' opacity='0.3'/%3E%3C/svg%3E");
+            background-size: 50%;
+            background-repeat: repeat;
+            opacity: 0.5;
+        }
+
+        /* 3. مراكز البيانات */
+        .data-bg {
+            background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+        }
+        .data-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='10' y='10' width='80' height='20' rx='5' fill='%23c4b5fd' opacity='0.4'/%3E%3Crect x='10' y='40' width='80' height='20' rx='5' fill='%23c4b5fd' opacity='0.4'/%3E%3Crect x='10' y='70' width='80' height='20' rx='5' fill='%23c4b5fd' opacity='0.4'/%3E%3C/svg%3E");
+            background-size: 70%;
+            opacity: 0.6;
+        }
+
+        /* 4. الشبكات والاتصالات */
+        .network-bg {
+            background: linear-gradient(135deg, #f59e0b 0%, #fcd34d 100%);
+        }
+        .network-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='10' cy='10' r='5' fill='%23fde68a' opacity='0.5'/%3E%3Ccircle cx='90' cy='50' r='5' fill='%23fde68a' opacity='0.5'/%3E%3Ccircle cx='50' cy='90' r='5' fill='%23fde68a' opacity='0.5'/%3E%3Cpath d='M10 10 L90 50 L50 90 Z' stroke='%23fde68a' stroke-width='1' opacity='0.3'/%3E%3C/svg%3E");
+            background-size: 40%;
+            opacity: 0.5;
+        }
+
+        /* 5. تطوير البرمجيات */
+        .code-bg {
+            background: linear-gradient(135deg, #ef4444 0%, #f87171 100%);
+        }
+        .code-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolyline points='30 20 10 50 30 80' fill='none' stroke='%23fca5a5' stroke-width='3' opacity='0.4'/%3E%3Cpolyline points='70 20 90 50 70 80' fill='none' stroke='%23fca5a5' stroke-width='3' opacity='0.4'/%3E%3C/svg%3E");
+            background-size: 50%;
+            opacity: 0.6;
+        }
+
+        /* 6. غرف التحكم والمراقبة */
+        .control-bg {
+            background: linear-gradient(135deg, #14b8a6 0%, #2dd4bf 100%);
+        }
+        .control-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='10' y='10' width='30' height='30' fill='%2367e8f9' opacity='0.4'/%3E%3Crect x='60' y='10' width='30' height='30' fill='%2367e8f9' opacity='0.4'/%3E%3Crect x='35' y='55' width='30' height='30' fill='%2367e8f9' opacity='0.4'/%3E%3C/svg%3E");
+            background-size: 60%;
+            opacity: 0.5;
+        }
+        
+        /* تصميم شريط الخبر العاجل (جديد) */
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .marquee-content {
+            white-space: nowrap;
+            animation: marquee 18s linear infinite; /* سرعة الخبر العاجل */
+        }
+
+
+
+       @keyframes slideOneByOne {
+        0% { transform: translateX(100%); opacity: 0; }
+        5% { opacity: 1; }
+        50% { transform: translateX(0%); opacity: 1; }
+        95% { opacity: 1; }
+        100% { transform: translateX(-100%); opacity: 0; }
+      }
+
+      .marquee-item {
+        animation: slideOneByOne 5s linear infinite;
+      }
+    
+       
+
+  
